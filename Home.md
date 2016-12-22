@@ -32,7 +32,15 @@ To use WFX in your own scripts just import the Wfx class, you also need to have 
     particle=Wfx()
     particle.load('some_file.wfx') #load particles form a file
     particle.start() #start the simulation
-    particle.set_global_force(Vec3(0,0,-1)) #set a global (gravity?) force
+    #set a global (gravity?) force
+    particle.global_force=Vec3(0,0,-1) #new way to do it
+    #particle.set_global_force(Vec3(0,0,-1)) #ugly way to do it
+    #link a NodePath with a emitter id
+    particle.emitters[0].node=some_node
+    #set a local force on particles with id=1
+    particle.emitters[1].force=Vec3(2, 0.5, -0.1)
+    #disable particles with a emitter id =3
+    particle.emitters[3].active=False
 
 Take a look inside wfx.py for a handful of usable functions, all the functions meant for end users are commented, Avoid using functions starting with a underscore ( like _make_points())... or use them if you feel like it, I'm a wiki not a cop.
 
