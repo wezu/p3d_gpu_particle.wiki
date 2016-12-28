@@ -151,7 +151,7 @@ As provided by help(Wfx):
 The hardest part of making good looking particles is... well making the particles. WFX comes with a editor that should make it a bit easier. The editor is still in development, more informations on how to use will fallow. Soon. Have some screenshots of it while you wait.
 ![setup](https://github.com/wezu/p3d_gpu_particle/raw/master/editor/manual/config.png)
 
-1. Particle Pool - the total number of available particles. This field is interpreted (run through eval()) so a value of 64\*64 will give you 4096 particles. The editor will find a texture size that is power-of-two and big enough to fit the set number of particles. There could actually be more particles available, but never less. 1 048 576 (1024*1024) should be a soft limit, you can have more but above this size/number the system may slow down significantly, on the other hand the difference between running physics for 4k particles and 250k particles is minute.    
+1. Particle Pool - the total number of available particles. This field is interpreted (run through eval()) so a value of 64\*64 will give you 4096 particles. The editor will find a texture size that is power-of-two and big enough to fit the set number of particles. There could actually be more particles available, but never less. 1 048 576 (1024*1024) should be a soft limit, you can have more but above this size/number the system may slow down significantly, on the other hand the difference between running physics for 4k particles and 250k particles is minute (that is 'small' not '60 seconds').    
 
 
 ![main panel](https://github.com/wezu/p3d_gpu_particle/raw/master/editor/manual/main_panel.png)
